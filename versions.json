@@ -1,6 +1,29 @@
 {
-  "updated": "06.12.2026",
+  "updated": "07.12.2026",
   "versions": {
+    "1.26.66.1": {
+      "type": "release",
+      "release_date": "18.11.2026",
+      "changelog": "https://minecraft.wiki/w/Bedrock_Edition_26.66",
+      "downloads": {
+        "arm64-v8a": {
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-arm64-v8a-compressed.apk"
+          }
+        },
+        "armeabi-v7a": {
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-66-1/minecraft-1.26.66.1-armeabi-v7a-compressed.apk"
+          }
+        }
+      }
+    },
     "1.21.121.1": {
       "type": "release",
       "release_date": "04.11.2025",
@@ -446,7 +469,7 @@
     "1.21.51.02": {
       "type": "release",
       "release_date": "11.12.2024",
-      "changelog": "This",
+      "changelog": "This version was reuploaded on Android on December 11 with the internal version number 1.21.51.02 to re-enable RenderDragon for ARMv8 devices after it had been mistakenly disabled in the original release.",
       "downloads": {
         "arm64-v8a": {
           "music": {
@@ -966,7 +989,7 @@
     },
     "1.20.62.02": {
       "type": "release",
-      "release_date": "1.20.62.02",
+      "release_date": "15.02.2024",
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/24148434660237-Minecraft-1-20-62-Bedrock",
       "downloads": {
         "arm64-v8a": {
