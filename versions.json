@@ -455,10 +455,6 @@
           "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.51-reup/minecraft-1.21.51.02-v8a-nm.apk"
           }
-        },
-        "armeabi-v7a": {
-          "music": {},
-          "no_music": {}
         }
       }
     },
@@ -1641,16 +1637,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/8770372777229-Minecraft-1-19-22-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.22/minecraft-1.19.22.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.22/minecraft-1.19.22.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1660,16 +1654,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/8554565798413-Minecraft-1-19-21-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.21/minecraft-1.19.21.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.21/minecraft-1.19.21.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1679,16 +1671,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/8268517593485-Minecraft-1-19-20-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.20/minecraft-1.19.20.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.20/minecraft-1.19.20.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1698,16 +1688,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/7803469757581-Minecraft-1-19-11-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.11/minecraft-1.19.11.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.11/minecraft-1.19.11.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1717,16 +1705,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/7463497138829-Minecraft-1-19-10-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.10/minecraft-1.19.10.03-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.10/minecraft-1.19.10.03-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1736,16 +1722,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/7093790226573-Minecraft-1-19-2-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.2/minecraft-1.19.2.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.2/minecraft-1.19.2.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1755,16 +1739,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/6613754674829-Minecraft-The-Wild-Update-1-19-0-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.0/minecraft-1.19.0.05-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.19.0/minecraft-1.19.0.05-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1774,16 +1756,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/5842521639693-Minecraft-1-18-31-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.31/minecraft-1.18.31.04-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.31/minecraft-1.18.31.04-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1793,16 +1773,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/5520890863245-Minecraft-1-18-30-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.30/minecraft-1.18.30.04-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.30/minecraft-1.18.30.04-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1812,16 +1790,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4432393403149-Minecraft-1-18-12-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.12/minecraft-1.18.12.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.12/minecraft-1.18.12.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1831,16 +1807,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4422385469837-Minecraft-1-18-10-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.10/minecraft-1.18.10.04-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.10/minecraft-1.18.10.04-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1850,16 +1824,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4416080068109-Minecraft-1-18-2-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.2/minecraft-1.18.2.03-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.2/minecraft-1.18.2.03-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1869,16 +1841,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4415394258317-Minecraft-1-18-1-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.1/minecraft-1.18.1.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.1/minecraft-1.18.1.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1888,16 +1858,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4414284658701-Minecraft-Caves-Cliffs-Part-II-1-18-0-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.0/minecraft-1.18.0.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.18.0/minecraft-1.18.0.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1907,16 +1875,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4411858037005-Minecraft-1-17-41-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.41/minecraft-1.17.41.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.41/minecraft-1.17.41.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1926,16 +1892,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4411311573133-Minecraft-1-17-40-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.40/minecraft-1.17.40.06-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.40/minecraft-1.17.40.06-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1945,16 +1909,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4410708945293-Minecraft-1-17-34-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.34/minecraft-1.17.34.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.34/minecraft-1.17.34.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1964,16 +1926,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4410304508429-Minecraft-1-17-32-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.32/minecraft-1.17.32.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.32/minecraft-1.17.32.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -1983,16 +1943,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4409292961677-Minecraft-1-17-30-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.30/minecraft-1.17.30.04-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.30/minecraft-1.17.30.04-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2002,16 +1960,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4406729569933-Minecraft-1-17-11-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.11/minecraft-1.17.11.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.11/minecraft-1.17.11.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2021,16 +1977,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4404454406285-Minecraft-1-17-10-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.10/minecraft-1.17.10.04-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.10/minecraft-1.17.10.04-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2040,16 +1994,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4403547028237-Minecraft-1-17-2-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.2/minecraft-1.17.2.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.2/minecraft-1.17.2.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2059,16 +2011,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/4402427632013-Minecraft-Caves-Cliffs-Part-I-1-17-0-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.0/minecraft-1.17.0.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.17.0/minecraft-1.17.0.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2078,16 +2028,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360059800372-Minecraft-1-16-221-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.221/minecraft-1.16.221.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.221/minecraft-1.16.221.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2097,16 +2045,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360059426071-Minecraft-1-16-220-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.220/minecraft-1.16.220.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.220/minecraft-1.16.220.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2116,16 +2062,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360057677072-Minecraft-1-16-210-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.210/minecraft-1.16.210.05-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.210/minecraft-1.16.210.05-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2135,16 +2079,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360053622851-Minecraft-1-16-201-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.201/minecraft-1.16.201.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.201/minecraft-1.16.201.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2154,16 +2096,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360052712132-Minecraft-1-16-200-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.200/minecraft-1.16.200.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.200/minecraft-1.16.200.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2173,16 +2113,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360052372592-Minecraft-1-16-101-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.101/minecraft-1.16.101.01-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.101/minecraft-1.16.101.01-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2192,16 +2130,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360052592091-Minecraft-1-16-100-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.100/minecraft-1.16.100.04-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.100/minecraft-1.16.100.04-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2211,16 +2147,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360048253952-Minecraft-1-16-40-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.40/minecraft-1.16.40.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.40/minecraft-1.16.40.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2230,16 +2164,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360046901272-Minecraft-1-16-20-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.20/minecraft-1.16.20.03-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.20/minecraft-1.16.20.03-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2249,16 +2181,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360046591051-Minecraft-1-16-10-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.10/minecraft-1.16.10.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.10/minecraft-1.16.10.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2268,16 +2198,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360045602971-Minecraft-1-16-1-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.1/minecraft-1.16.1.02-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.1/minecraft-1.16.1.02-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     },
@@ -2287,16 +2215,14 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/360044928311-Minecraft-Nether-Update-1-16-0-Bedrock",
       "downloads": {
         "arm64-v8a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.0/minecraft-1.16.0.2-v8a.apk"
-          },
-          "no_music": {}
+          }
         },
         "armeabi-v7a": {
-          "music": {
+          "no_music": {
             "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.16.0/minecraft-1.16.0.2-v7a.apk"
-          },
-          "no_music": {}
+          }
         }
       }
     }
