@@ -1050,7 +1050,7 @@
     "1.21.31.05": {
       "type": "release",
       "release_date": "10.10.2024",
-      "changelog": "This",
+      "changelog": "This version has been reuploaded on the Google Play Store with the internal version number 1.21.31.05 on October 10, after beta 1.21.50.20 was accidentally released to all users, even those not enrolled in the beta program.",
       "downloads": {
         "arm64-v8a": {
           "code": 972105021,
