@@ -916,24 +916,19 @@
         "arm64-v8a": {
           "code": 972107201,
           "music": {
-            "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.72/minecraft-1.21.72.01-v8a.apk",
-            "MCPEHUB": "https://mcpehub.org/engine/getfile.php?id=46977",
-            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-72/minecraft-1-21-72-01-arm64-v8a-xbox-servers.apk"
+            "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.72/minecraft-1.21.72.01-v8a.apk"
           },
           "no_music": {
-            "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.72/minecraft-1.21.72.01-v8a-nm.apk",
-            "MCPEHUB": "https://mcpehub.org/engine/getfile.php?id=46978"
+            "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.72/minecraft-1.21.72.01-v8a-nm.apk"
           }
         },
         "armeabi-v7a": {
           "code": 952107201,
           "music": {
-            "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.72/minecraft-1.21.72.01-v7a.apk",
-            "MCPEHUB": "https://mcpehub.org/engine/getfile.php?id=47060"
+            "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.72/minecraft-1.21.72.01-v7a.apk"
           },
           "no_music": {
-            "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.72/minecraft-1.21.72.01-v7a-nm.apk",
-            "MCPEHUB": "https://mcpehub.org/engine/getfile.php?id=47061"
+            "GitHub (Akres)": "https://github.com/theakres/minecraft-apk/releases/download/1.21.72/minecraft-1.21.72.01-v7a-nm.apk"
           }
         }
       }
