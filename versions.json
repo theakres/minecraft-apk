@@ -355,7 +355,7 @@
     "1.26.22.1": {
       "type": "release",
       "release_date": "21.05.2026",
-      "changelog": "https://minecraft.wiki/w/Bedrock_Edition_26.22",
+      "changelog": "https://feedback.minecraft.net/hc/en-us/articles/46043306833805",
       "downloads": {
         "arm64-v8a": {
           "code": 972602201,
