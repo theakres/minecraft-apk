@@ -7,10 +7,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/50315932701837",
       "downloads": {
         "arm64-v8a": {
-          "code": 972607003
+          "code": 972607003,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952607003
+          "code": 952607003,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-70-3/minecraft-1.26.70.3-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -345,10 +357,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/46043306833805",
       "downloads": {
         "arm64-v8a": {
-          "code": 972602301
+          "code": 972602301,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-23-1/minecraft-1.26.23.1-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-23-1/minecraft-1.26.23.1-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952602301
+          "code": 952602301,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-23-1/minecraft-1.26.23.1-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-23-1/minecraft-1.26.23.1-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -433,10 +457,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/44799887672973",
       "downloads": {
         "arm64-v8a": {
-          "code": 972601301
+          "code": 972601301,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-13-1/minecraft-1.26.13.1-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-13-1/minecraft-1.26.13.1-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952601301
+          "code": 952601301,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-13-1/minecraft-1.26.13.1-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-13-1/minecraft-1.26.13.1-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -446,10 +482,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/44732288765837",
       "downloads": {
         "arm64-v8a": {
-          "code": 972601202
+          "code": 972601202,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-12-2/minecraft-1.26.12.2-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-12-2/minecraft-1.26.12.2-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952601202
+          "code": 952601202,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-12-2/minecraft-1.26.12.2-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-12-2/minecraft-1.26.12.2-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -459,10 +507,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/44418129038733",
       "downloads": {
         "arm64-v8a": {
-          "code": 972601004
+          "code": 972601004,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-10-4/minecraft-1.26.10.4-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-10-4/minecraft-1.26.10.4-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952601004
+          "code": 952601004,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-10-4/minecraft-1.26.10.4-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-10-4/minecraft-1.26.10.4-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -472,10 +532,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/43861703542925",
       "downloads": {
         "arm64-v8a": {
-          "code": 972600301
+          "code": 972600301,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-3-1/minecraft-1.26.3.1-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-3-1/minecraft-1.26.3.1-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952600301
+          "code": 952600301,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-3-1/minecraft-1.26.3.1-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-3-1/minecraft-1.26.3.1-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -485,10 +557,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/43812188348813",
       "downloads": {
         "arm64-v8a": {
-          "code": 972600201
+          "code": 972600201,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-2-1/minecraft-1.26.2.1-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-2-1/minecraft-1.26.2.1-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952600201
+          "code": 952600201,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-2-1/minecraft-1.26.2.1-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-2-1/minecraft-1.26.2.1-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -498,10 +582,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/43648860943245",
       "downloads": {
         "arm64-v8a": {
-          "code": 972600101
+          "code": 972600101,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-1-1/minecraft-1.26.1.1-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-1-1/minecraft-1.26.1.1-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952600101
+          "code": 952600101,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-1-1/minecraft-1.26.1.1-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-1-1/minecraft-1.26.1.1-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -511,10 +607,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/43274629736717",
       "downloads": {
         "arm64-v8a": {
-          "code": 972600002
+          "code": 972600002,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-0-2/minecraft-1.26.0.2-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-0-2/minecraft-1.26.0.2-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952600002
+          "code": 952600002,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-0-2/minecraft-1.26.0.2-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-26-0-2/minecraft-1.26.0.2-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -524,10 +632,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/42519424555021",
       "downloads": {
         "arm64-v8a": {
-          "code": 972113201
+          "code": 972113201,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-132-1/minecraft-1.21.132.1-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-132-1/minecraft-1.21.132.1-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952113201
+          "code": 952113201,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-132-1/minecraft-1.21.132.1-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-132-1/minecraft-1.21.132.1-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -537,10 +657,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/41979788279181",
       "downloads": {
         "arm64-v8a": {
-          "code": 972113101
+          "code": 972113101,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-131-1/minecraft-1.21.131.1-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-131-1/minecraft-1.21.131.1-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952113101
+          "code": 952113101,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-131-1/minecraft-1.21.131.1-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-131-1/minecraft-1.21.131.1-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -550,10 +682,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/41446685014669",
       "downloads": {
         "arm64-v8a": {
-          "code": 972113003
+          "code": 972113003,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-130-3/minecraft-1.21.130.3-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-130-3/minecraft-1.21.130.3-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952113003
+          "code": 952113003,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-130-3/minecraft-1.21.130.3-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-130-3/minecraft-1.21.130.3-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -563,10 +707,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/41224903492621",
       "downloads": {
         "arm64-v8a": {
-          "code": 972112402
+          "code": 972112402,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-124-2/minecraft-1.21.124.2-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-124-2/minecraft-1.21.124.2-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952112402
+          "code": 952112402,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-124-2/minecraft-1.21.124.2-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-124-2/minecraft-1.21.124.2-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
@@ -576,10 +732,22 @@
       "changelog": "https://feedback.minecraft.net/hc/en-us/articles/41112550913677",
       "downloads": {
         "arm64-v8a": {
-          "code": 972112302
+          "code": 972112302,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-123-2/minecraft-1.21.123.2-arm64-v8a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-123-2/minecraft-1.21.123.2-arm64-v8a-compressed.apk"
+          }
         },
         "armeabi-v7a": {
-          "code": 952112302
+          "code": 952112302,
+          "music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-123-2/minecraft-1.21.123.2-armeabi-v7a.apk"
+          },
+          "no_music": {
+            "MCPELife": "https://dl.minecraftandroid.net/minecraft-pe/1-21-123-2/minecraft-1.21.123.2-armeabi-v7a-compressed.apk"
+          }
         }
       }
     },
