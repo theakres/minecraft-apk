@@ -1230,8 +1230,8 @@
       "type": "release",
       "release_date": "11.12.2024",
       "changelog": {
-        "en": "This version was reuploaded on Android on December 11 with the internal version number 1.21.51.02 to re-enable RenderDragon for ARMv8 devices after it had been mistakenly disabled in the original release.",
-        "ru": "Эта версия была перезалита на Android 11 декабря с внутренним номером версии 1.21.51.02, чтобы снова включить RenderDragon на устройствах ARMv8 после того, как он был по ошибке отключён в исходном релизе."
+        "en": "This version was reuploaded with the internal version number 1.21.51.02 to re-enable RenderDragon for arm64-v8a devices after it had been mistakenly disabled in the original release.",
+        "ru": "Эта версия была перезалита с внутренним номером версии 1.21.51.02, чтобы снова включить RenderDragon на устройствах arm64-v8a после того, как он был по ошибке отключён в исходном релизе."
       },
       "downloads": {
         "arm64-v8a": {
@@ -1399,8 +1399,8 @@
       "type": "release",
       "release_date": "10.10.2024",
       "changelog": {
-        "en": "This version has been reuploaded on the Google Play Store with the internal version number 1.21.31.05 on October 10, after beta 1.21.50.20 was accidentally released to all users, even those not enrolled in the beta program.",
-        "ru": "Эта версия была перезалита в Google Play 10 октября с внутренним номером версии 1.21.31.05, после того как бета 1.21.50.20 по ошибке вышла для всех пользователей, включая тех, кто не участвует в бета-программе."
+        "en": "This version has been reuploaded on the Google Play Store with the internal version number 1.21.31.05, after beta 1.21.50.20 was accidentally released to all users, even those not enrolled in the beta program.",
+        "ru": "Эта версия была перезалита в Google Play с внутренним номером версии 1.21.31.05, после того как бета 1.21.50.20 по ошибке вышла для всех пользователей, включая тех, кто не участвует в бета-программе."
       },
       "downloads": {
         "arm64-v8a": {
